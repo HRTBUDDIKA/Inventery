@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ─── res/values/strings.xml ───────────────────────────────────────────── -->
+<resources>
+    <string name="app_name">INVentery</string>
+
+    <!-- Products -->
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="category">Category</string>
+    <string name="price">Price (Rs.)</string>
+    <string name="stock">Stock</string>
+    <string name="unit">Unit</string>
+    <string name="barcode">Barcode</string>
+    <string name="generate">Generate</string>
+    <string name="save_product">Save Product</string>
+    <string name="no_products">No products yet. Tap + to add.</string>
+
+    <!-- Billing -->
+    <string name="scan_barcode">Scan Barcode</string>
+    <string name="enter_barcode_manually">Enter barcode manually</string>
+    <string name="cart_empty">Scan or enter a barcode to add items</string>
+    <string name="finalise_bill">Finalise Bill</string>
+    <string name="clear_cart">Clear Cart</string>
+
+    <!-- Bills -->
+    <string name="all_bills">All Bills</string>
+    <string name="filter_by_date">Filter by date</string>
+    <string name="no_bills">No bills found.</string>
+
+    <!-- Statement -->
+    <string name="dashboard">Dashboard</string>
+    <string name="today">Today</string>
+    <string name="last_7_days">Last 7 Days Revenue</string>
+    <string name="daily_statement">Daily Statement</string>
+    <string name="export">Export</string>
+    <string name="top_selling">Top Selling Products</string>
+
+    <!-- Barcode -->
+    <string name="download_barcode">Download Barcode</string>
+    <string name="share_barcode">Share Barcode</string>
+    <string name="print_barcode">Print Barcode</string>
+</resources>

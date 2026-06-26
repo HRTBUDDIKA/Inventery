@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ─── res/navigation/nav_graph.xml ─────────────────────────────────────── -->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/statementFragment">
+
+    <!-- ── Dashboard / Statement ──────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/statementFragment"
+        android:name="com.example.inventery.ui.statement.StatementFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_statement" />
+
+    <!-- ── Products ───────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.example.inventery.ui.products.ProductsFragment"
+        android:label="Products"
+        tools:layout="@layout/fragment_products">
+
+        <action
+            android:id="@+id/action_products_to_add_edit"
+            app:destination="@id/addEditProductFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right">
+            <argument
+                android:name="productId"
+                app:argType="integer"
+                android:defaultValue="-1" />
+        </action>
+
+        <action
+            android:id="@+id/action_products_to_barcode"
+            app:destination="@id/barcodeFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right">
+            <argument
+                android:name="productId"
+                app:argType="integer" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditProductFragment"
+        android:name="com.example.inventery.ui.products.AddEditProductFragment"
+        android:label="Add / Edit Product"
+        tools:layout="@layout/fragment_add_edit_product">
+        <argument
+            android:name="productId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/barcodeFragment"
+        android:name="com.example.inventery.ui.barcode.BarcodeFragment"
+        android:label="Barcode"
+        tools:layout="@layout/fragment_barcode">
+        <argument
+            android:name="productId"
+            app:argType="integer" />
+    </fragment>
+
+    <!-- ── Billing ─────────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/billingFragment"
+        android:name="com.example.inventery.ui.billing.BillingFragment"
+        android:label="Billing"
+        tools:layout="@layout/fragment_billing" />
+
+    <!-- ── Bills ───────────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/billsFragment"
+        android:name="com.example.inventery.ui.bills.BillsFragment"
+        android:label="Bills"
+        tools:layout="@layout/fragment_bills">
+
+        <action
+            android:id="@+id/action_bills_to_bill_detail"
+            app:destination="@id/billDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right">
+            <argument
+                android:name="billId"
+                app:argType="integer" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/billDetailFragment"
+        android:name="com.example.inventery.ui.bills.BillDetailFragment"
+        android:label="Bill Detail"
+        tools:layout="@layout/fragment_bill_detail">
+        <argument
+            android:name="billId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>

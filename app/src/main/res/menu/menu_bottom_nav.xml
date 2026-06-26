@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ─── res/menu/menu_bottom_nav.xml ─────────────────────────────────────── -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/statementFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/productsFragment"
+        android:icon="@drawable/ic_box"
+        android:title="Products" />
+
+    <item
+        android:id="@+id/billingFragment"
+        android:icon="@drawable/ic_scan"
+        android:title="Billing" />
+
+    <item
+        android:id="@+id/billsFragment"
+        android:icon="@drawable/ic_receipt"
+        android:title="Bills" />
+
+</menu>
